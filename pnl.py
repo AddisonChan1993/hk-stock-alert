@@ -9,7 +9,7 @@ import yfinance as yf
 PORTFOLIO = {
     '3070.HK': {'name': '平安香港高息', 'shares': 2300, 'avg_price': 41.494},
     '3466.HK': {'name': '恒生高息股',   'shares': 5200, 'avg_price': 20.689},
-    '0005.HK': {'name': '滙豐控股',     'shares': 400,  'avg_price': 124.300},
+    '0005.HK': {'name': '滙豐控股',     'shares': 800,  'avg_price': 126.050},
     '3750.HK': {'name': '寧德時代',     'shares': 200,  'avg_price': 593.500},
     '0939.HK': {'name': '建設銀行',     'shares': 5000, 'avg_price': 8.920},
     '6823.HK': {'name': '香港電訊',     'shares': 3000, 'avg_price': 12.630},
